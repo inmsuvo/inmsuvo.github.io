@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="252" viewBox="0 0 840 252" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.22,1,.36,1) forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+    .bar{transform-box:fill-box;transform-origin:bottom;animation:bp 3.4s ease-in-out infinite}
+    @keyframes bp{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+    .sw{animation:sw 9s steps(3,end) infinite}
+    @keyframes sw{0%,33%{fill:#e64c52}33.1%,66%{fill:#1f6b57}66.1%,100%{fill:#2746a6}}
+    @media (prefers-reduced-motion:reduce){.pop,.bar,.sw{animation:none!important;opacity:1!important;transform:none!important}}
+  </style>
+  <rect width="840" height="252" rx="16" fill="#0b0c14" stroke="#eef0f5" stroke-opacity="0.09"/>
+  <text x="28" y="38" font-size="20" font-weight="700" fill="#f1f2f7" letter-spacing="-0.4">What's inside the site</text>
+  <text x="812" y="37" font-size="13" text-anchor="end" fill="#8f95a6">single-file · zero-build · responsive</text>
+
+  <!-- Yellow Websites & UIs -->
+  <g class="pop" style="animation-delay:.08s">
+    <rect x="28" y="56" width="250" height="82" rx="14" fill="#f7c63f"/>
+    <text x="46" y="86" font-size="17" font-weight="700" fill="#17181d">Websites &amp; UIs</text>
+    <text x="46" y="106" font-size="12" fill="#3d3110">Pixel sunset &amp; parallax scenes</text>
+    <rect x="234" y="76" width="28" height="28" rx="6" class="sw"/>
+    <rect x="46" y="118" width="90" height="6" rx="3" fill="#17181d" opacity="0.18"/>
+  </g>
+
+  <!-- Green Android Apps -->
+  <g class="pop" style="animation-delay:.16s">
+    <rect x="294" y="56" width="250" height="82" rx="14" fill="#1f6b57"/>
+    <text x="312" y="86" font-size="17" font-weight="700" fill="#f1f2f7">Android Apps</text>
+    <text x="312" y="106" font-size="12" fill="#d5ece5">Kotlin, Compose &amp; NDK tools</text>
+    <rect class="bar" x="492" y="84" width="8" height="36" rx="2" fill="#f7c63f"/>
+    <rect class="bar" x="504" y="74" width="8" height="46" rx="2" fill="#a8e0cc" style="animation-delay:.4s"/>
+    <rect class="bar" x="516" y="92" width="8" height="28" rx="2" fill="#ffc98a" style="animation-delay:.8s"/>
+  </g>
+
+  <!-- White Mini Apps -->
+  <g class="pop" style="animation-delay:.24s">
+    <rect x="560" y="56" width="252" height="82" rx="14" fill="#ffffff"/>
+    <text x="578" y="86" font-size="17" font-weight="700" fill="#17181d">Mini Apps</text>
+    <text x="578" y="106" font-size="12" fill="#5b606d">Telegram tools &amp; dark UIs</text>
+    <rect x="742" y="82" width="52" height="28" rx="7" fill="#1f73b7"/>
+    <text x="768" y="100" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">+ Open</text>
+  </g>
+
+  <!-- Sky Blue Bots & APIs -->
+  <g class="pop" style="animation-delay:.32s">
+    <rect x="28" y="152" width="250" height="74" rx="14" fill="#cfe0ee"/>
+    <text x="46" y="182" font-size="17" font-weight="700" fill="#17181d">Bots &amp; APIs</text>
+    <text x="46" y="202" font-size="12" fill="#355066">Local OpenAI API bridges</text>
+    <rect x="214" y="176" width="46" height="24" rx="8" fill="#d8f5c0"/>
+    <text x="237" y="192" font-size="10.5" font-weight="700" text-anchor="middle" fill="#17181d">200 OK</text>
+  </g>
+
+  <!-- Lavender AI & Agents -->
+  <g class="pop" style="animation-delay:.4s">
+    <rect x="294" y="152" width="250" height="74" rx="14" fill="#ece6fb"/>
+    <text x="312" y="182" font-size="17" font-weight="700" fill="#17181d">AI &amp; Agents</text>
+    <text x="312" y="202" font-size="12" fill="#463a66">On-device LLMs &amp; workflows</text>
+    <rect x="492" y="176" width="34" height="26" rx="7" fill="#6a46d1"/>
+    <text x="509" y="194" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">✓</text>
+  </g>
+
+  <!-- Cobalt Blueprint Builder -->
+  <g class="pop" style="animation-delay:.48s">
+    <rect x="560" y="152" width="252" height="74" rx="14" fill="#2746a6"/>
+    <text x="578" y="182" font-size="17" font-weight="700" fill="#f1f2f7">Order Builder</text>
+    <text x="578" y="202" font-size="12" fill="#dbe4ff">Pre-filled Telegram link</text>
+    <rect x="742" y="176" width="52" height="26" rx="7" fill="#ffc98a"/>
+    <text x="768" y="193" font-size="11.5" font-weight="700" text-anchor="middle" fill="#20150a">Send ↗</text>
+  </g>
+</svg>
