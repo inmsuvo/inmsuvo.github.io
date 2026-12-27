@@ -38,8 +38,23 @@
       --nav-h: 64px;
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    ::selection { background: var(--lamp); color: var(--ink); }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    input, textarea {
+      -webkit-user-select: text;
+      user-select: text;
+      -webkit-touch-callout: default;
+    }
+    img, svg, a { -webkit-user-drag: none; }
+    ::selection { background: transparent; color: inherit; }
+    input::selection, textarea::selection { background: var(--lamp); color: var(--ink); }
 
     html {
       scroll-behavior: smooth;
@@ -59,12 +74,89 @@
 
     img, svg { display: block; }
     a { color: inherit; text-decoration: none; }
-    button, input { font: inherit; color: inherit; background: none; border: none; }
+    button, input { font: inherit; color: inherit; background: none; border: none; outline: none; }
     button { cursor: pointer; }
     section[id] { scroll-margin-top: 68px; }
 
+    *:focus { outline: none; }
     :focus-visible { outline: 2px solid var(--lamp); outline-offset: 3px; border-radius: 8px; }
     .px { image-rendering: pixelated; shape-rendering: crispEdges; }
+
+    /* Sun halo, rays, horizon mist & scroll reveal animations */
+    .sun-layer {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sunFloat 7s ease-in-out infinite alternate;
+    }
+    .sun-halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sunPulse 4.6s ease-in-out infinite alternate;
+    }
+    .sun-ray {
+      animation: rayGlow 3.6s ease-in-out infinite alternate;
+    }
+    .sun-ray.r2 { animation-delay: 1.2s; }
+    @keyframes sunFloat { from { transform: translateY(0); } to { transform: translateY(-6px); } }
+    @keyframes sunPulse { from { opacity: 0.72; transform: scale(0.95); } to { opacity: 1; transform: scale(1.06); } }
+    @keyframes rayGlow { from { opacity: 0.2; transform: scaleX(0.94); } to { opacity: 0.58; transform: scaleX(1.06); } }
+
+    .valley-mist {
+      position: absolute;
+      left: -10%; right: -10%;
+      bottom: 12%;
+      height: 110px;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 35% 60% at 24% 60%, rgba(255, 201, 138, 0.14), transparent 70%),
+        radial-gradient(ellipse 40% 55% at 74% 55%, rgba(242, 135, 107, 0.16), transparent 70%);
+      animation: mistDrift 18s ease-in-out infinite alternate;
+    }
+    @keyframes mistDrift { from { transform: translateX(-28px); opacity: 0.7; } to { transform: translateX(32px); opacity: 1; } }
+
+    .mote {
+      position: absolute;
+      width: 3px; height: 3px;
+      background: #ffe9b8;
+      opacity: 0;
+      animation: moteFloat var(--dur, 10s) steps(30, end) var(--del, 0s) infinite;
+    }
+    @keyframes moteFloat {
+      0% { opacity: 0; transform: translate(0, 20px); }
+      20% { opacity: 0.7; }
+      80% { opacity: 0.45; }
+      100% { opacity: 0; transform: translate(var(--mx, 20px), -120px); }
+    }
+
+    .tap-burst {
+      position: fixed;
+      width: 14px; height: 14px;
+      margin: -7px 0 0 -7px;
+      border-radius: 50%;
+      border: 2px solid var(--lamp);
+      pointer-events: none;
+      z-index: 95;
+      animation: burstOut 0.42s var(--ease) forwards;
+    }
+    @keyframes burstOut {
+      from { opacity: 0.85; transform: scale(0.35); }
+      to { opacity: 0; transform: scale(2.8); }
+    }
+
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+    }
+    .reveal-item.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .btn:active, .filter-pill:active, .bp-chip:active, .faq-btn:active, .sign-board:active {
+      transform: scale(0.96) !important;
+      transition-duration: 0.08s !important;
+    }
 
     .container {
       position: relative;
@@ -817,6 +909,11 @@
           <span class="star" style="top:16%;left:93%;--d:2.4s;--delay:1.1s"></span>
           <span class="meteor"></span>
           <span class="meteor m2"></span>
+          <span class="mote" style="bottom:28%;left:58%;--mx:18px;--dur:9s"></span>
+          <span class="mote" style="bottom:22%;left:72%;--mx:-22px;--dur:11s;--del:1.4s"></span>
+          <span class="mote" style="bottom:32%;left:84%;--mx:14px;--dur:8.5s;--del:2.6s"></span>
+          <span class="mote" style="bottom:20%;left:46%;--mx:-16px;--dur:10.5s;--del:3.2s"></span>
+          <span class="mote" style="bottom:35%;left:66%;--mx:24px;--dur:12s;--del:.8s"></span>
           <div class="bird-flock">
             <svg class="bird px" viewBox="0 0 14 8"><path fill="#22183e" d="M0 2h3v2h2v2h4V4h2V2h3v2h-2v2h-2v2H4V6H2V4H0z"/></svg>
             <svg class="bird px" viewBox="0 0 14 8"><path fill="#22183e" d="M0 2h3v2h2v2h4V4h2V2h3v2h-2v2h-2v2H4V6H2V4H0z"/></svg>
@@ -825,11 +922,18 @@
           </div>
         </div>
 
-        <!-- Glowing Stepped Pixel Sunset Sun -->
-        <svg class="vista-layer px" style="--lag: 58" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax slice">
-          <path fill="#ffd9a0" opacity="0.22" d="M896 292h128v16h32v16h16v32h16v96h-16v32h-16v16h-32v16H896v-16h-32v-16h-16v-32h-16v-96h16v-32h16v-16h32z"/>
-          <path fill="#ffc98a" opacity="0.58" d="M912 308h96v16h24v16h16v24h16v64h-16v24h-16v16h-24v16h-96v-16h-24v-16h-16v-24h-16v-64h16v-24h16v-16h24z"/>
-          <path fill="#fff3cf" d="M928 324h64v16h16v16h16v56h-16v16h-16v16h-64v-16h-16v-16h-16v-56h16v-16h16z"/>
+        <!-- High-Res Layered Sunset Pixel Sun (generated procedurally) -->
+        <svg class="vista-layer px" style="--lag: 56" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax slice" id="hero-sun">
+          <defs>
+            <radialGradient id="sunGlowGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffe7b0" stop-opacity="0.72"/>
+              <stop offset="40%" stop-color="#ffb874" stop-opacity="0.32"/>
+              <stop offset="72%" stop-color="#e87a6b" stop-opacity="0.1"/>
+              <stop offset="100%" stop-color="#e87a6b" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle class="sun-halo" cx="960" cy="408" r="240" fill="url(#sunGlowGrad)"/>
+          <g class="sun-layer" id="sun-disc"></g>
         </svg>
 
         <!-- Drifting Pixel Clouds -->
@@ -849,6 +953,9 @@
           <path fill="#4a2854" d="M0 536 L80 512 L136 520 L216 480 L280 508 L368 472 L456 516 L544 492 L640 448 L720 492 L808 512 L904 468 L984 504 L1088 456 L1168 488 L1240 472 L1280 484 L1280 720 L0 720 Z"/>
           <path fill="#2d1d42" d="M0 572 L72 544 L152 560 L248 524 L336 552 L424 528 L520 564 L616 520 L704 556 L800 536 L888 564 L984 528 L1072 552 L1176 516 L1280 548 L1280 720 L0 720 Z"/>
         </svg>
+
+        <!-- Soft drifting valley mist -->
+        <div class="valley-mist"></div>
 
         <!-- 3-Depth Foreground Pine Forest -->
         <svg class="vista-layer px" style="--lag: 0" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax slice" id="hero-pines">
@@ -1554,6 +1661,90 @@
       drawer.classList.remove('open');
       burger.setAttribute('aria-expanded', 'false');
     }));
+    // Procedural high-res pixel sunset sun (4px scanlines + vertical gradient + horizontal light cuts)
+    (function drawSunsetSun() {
+      const disc = document.getElementById('sun-disc');
+      if (!disc) return;
+      const NS = 'http://www.w3.org/2000/svg';
+      const cx = 960, cy = 408, R = 104, step = 4;
+      const palette = ['#fff9e2', '#fff1c4', '#ffe09b', '#ffc176', '#f7956c', '#e46c68'];
+      const addRect = (x, y, w, h, fill, op = 1, cls = '') => {
+        const r = document.createElementNS(NS, 'rect');
+        r.setAttribute('x', x); r.setAttribute('y', y);
+        r.setAttribute('width', w); r.setAttribute('height', h);
+        r.setAttribute('fill', fill);
+        if (op < 1) r.setAttribute('opacity', op);
+        if (cls) r.setAttribute('class', cls);
+        disc.appendChild(r);
+      };
+
+      // Subtle glowing pixel horizon rays extending left & right
+      addRect(cx - 210, cy + 44, 420, 4, '#ffd9a0', 0.25, 'sun-ray');
+      addRect(cx - 170, cy + 60, 340, 4, '#f7956c', 0.3, 'sun-ray r2');
+      addRect(cx - 240, cy + 76, 480, 4, '#ea9375', 0.22, 'sun-ray');
+
+      // Soft inner corona ring (8px larger, subtle warm glow)
+      for (let dy = -(R + 12); dy <= R + 12; dy += step) {
+        const w = Math.round(Math.sqrt(Math.max(0, (R + 12) ** 2 - dy * dy)) / step) * step;
+        if (w > 0) addRect(cx - w, cy + dy, w * 2, step, '#ffc98a', 0.16);
+      }
+
+      // Main crisp circular pixel disc with retro lower horizon cuts
+      const cuts = [
+        { y: 42, h: 4 },
+        { y: 58, h: 4 },
+        { y: 72, h: 6 },
+        { y: 86, h: 6 },
+      ];
+      for (let dy = -R; dy < R; dy += step) {
+        if (cuts.some((c) => dy >= c.y && dy < c.y + c.h)) continue;
+        const w = Math.round(Math.sqrt(Math.max(0, R * R - dy * dy)) / step) * step;
+        if (w <= 0) continue;
+        const t = (dy + R) / (2 * R);
+        const col = palette[Math.min(palette.length - 1, Math.floor(t * palette.length))];
+        addRect(cx - w, cy + dy, w * 2, step, col);
+      }
+
+      // Warm highlight gleam along the upper curve
+      for (let dy = -R + 10; dy < -R + 34; dy += step) {
+        const w = Math.round(Math.sqrt(Math.max(0, (R - 14) ** 2 - dy * dy)) / step) * step;
+        if (w > 0) addRect(cx - w * 0.65, cy + dy, w * 1.1, step, '#ffffff', 0.28);
+      }
+    })();
+
+    // Scroll reveal for cards, tiles, FAQ items & contact boards
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+    function bindReveals() {
+      document.querySelectorAll('.project, .tile, .faq-btn, .sign-board').forEach((el, i) => {
+        if (!el.classList.contains('in-view')) {
+          el.classList.add('reveal-item');
+          el.style.transitionDelay = `${(i % 4) * 55}ms`;
+          revObs.observe(el);
+        }
+      });
+    }
+    bindReveals();
+    filterPills.forEach((btn) => btn.addEventListener('click', () => requestAnimationFrame(bindReveals)));
+
+    // Subtle custom tap ring replacing default browser tap highlight
+    document.addEventListener('pointerdown', (e) => {
+      if (document.documentElement.dataset.paused === 'true') return;
+      if (e.target.closest('input, textarea')) return;
+      const ring = document.createElement('span');
+      ring.className = 'tap-burst';
+      ring.style.left = `${e.clientX}px`;
+      ring.style.top = `${e.clientY}px`;
+      document.body.appendChild(ring);
+      setTimeout(() => ring.remove(), 440);
+    }, { passive: true });
   </script>
 </body>
 </html>
