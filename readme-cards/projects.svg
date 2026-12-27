@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#271a45"/><stop offset="100%" stop-color="#5b3175"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#133b35"/><stop offset="100%" stop-color="#1f6b57"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#431827"/><stop offset="100%" stop-color="#8c2d42"/></linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b2f66"/><stop offset="100%" stop-color="#2d55a6"/></linearGradient>
+  </defs>
+  <style>
+    .in{opacity:0;animation:in .5s ease forwards}
+    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.in{animation:none!important;opacity:1!important;transform:none!important}}
+  </style>
+  <rect width="840" height="236" rx="16" fill="#0b0c14" stroke="#25293f"/>
+  <text x="28" y="38" font-size="20" font-weight="700" fill="#f1f2f7" letter-spacing="-0.4">Featured projects</text>
+  <text x="812" y="37" font-size="13" text-anchor="end" fill="#ffc98a">live stars · filterable on site ↗</text>
+
+  <!-- Card 1: your-friend -->
+  <g class="in" style="animation-delay:.06s">
+    <rect x="28" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
+    <rect x="28" y="56" width="184" height="72" rx="14" fill="url(#g1)"/>
+    <rect x="28" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
+    <g transform="translate(154,68) scale(2.6)" fill="#d8b4fe" opacity="0.9">
+      <path d="M4 3h2v2h4V3h2v2h1v6h-1v2h-2v-2H6v2H4v-2H3V5h1V3zm2 3v3h1V6H6zm3 0v3h1V6H9z"/>
+    </g>
+    <text x="42" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 6</text>
+    <text x="42" y="114" font-size="15.5" font-weight="700" fill="#fff">your-friend</text>
+    <text x="42" y="152" font-size="12" fill="#b9bdca">Android AI agent with</text>
+    <text x="42" y="169" font-size="12" fill="#b9bdca">live animated character</text>
+    <circle cx="46" cy="193" r="4" fill="#d8b4fe"/>
+    <text x="56" y="197" font-size="11.5" fill="#8f95a6">Java · AI</text>
+  </g>
+
+  <!-- Card 2: PlayTube -->
+  <g class="in" style="animation-delay:.14s">
+    <rect x="228" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
+    <rect x="228" y="56" width="184" height="72" rx="14" fill="url(#g2)"/>
+    <rect x="228" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
+    <g transform="translate(354,68) scale(2.6)" fill="#86efac" opacity="0.9">
+      <path d="M4 3h2v1h2v1h2v1h2v1h1v2h-1v1h-2v1H8v1H6v1H4V3z"/>
+    </g>
+    <text x="242" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 1</text>
+    <text x="242" y="114" font-size="15.5" font-weight="700" fill="#fff">PlayTube</text>
+    <text x="242" y="152" font-size="12" fill="#b9bdca">Kotlin &amp; Compose app</text>
+    <text x="242" y="169" font-size="12" fill="#b9bdca">with liquid glass UI</text>
+    <circle cx="246" cy="193" r="4" fill="#86efac"/>
+    <text x="256" y="197" font-size="11.5" fill="#8f95a6">Kotlin · UI</text>
+  </g>
+
+  <!-- Card 3: apk-fortify -->
+  <g class="in" style="animation-delay:.22s">
+    <rect x="428" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
+    <rect x="428" y="56" width="184" height="72" rx="14" fill="url(#g3)"/>
+    <rect x="428" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
+    <g transform="translate(554,68) scale(2.6)" fill="#fda4af" opacity="0.9">
+      <path d="M7 2h2v1h3v1h2v5h-1v2h-1v1h-1v1H9v1H7v-1H5v-1H4v-1H3V9H2V4h2V3h3V2zm0 4v3h2V6H7z"/>
+    </g>
+    <text x="442" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 1</text>
+    <text x="442" y="114" font-size="15.5" font-weight="700" fill="#fff">apk-fortify</text>
+    <text x="442" y="152" font-size="12" fill="#b9bdca">On-device APK protector</text>
+    <text x="442" y="169" font-size="12" fill="#b9bdca">&amp; REPACK studio</text>
+    <circle cx="446" cy="193" r="4" fill="#fda4af"/>
+    <text x="456" y="197" font-size="11.5" fill="#8f95a6">C++ · Security</text>
+  </g>
+
+  <!-- Card 4: LocalLLM -->
+  <g class="in" style="animation-delay:.3s">
+    <rect x="628" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
+    <rect x="628" y="56" width="184" height="72" rx="14" fill="url(#g4)"/>
+    <rect x="628" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
+    <g transform="translate(754,68) scale(2.6)" fill="#93c5fd" opacity="0.9">
+      <path d="M5 1h1v2h2V1h1v2h2V1h1v2h1v1h2v1h-2v2h2v1h-2v2h2v1h-2v1h-1v2h-1v-2H9v2H8v-2H6v2H5v-2H4v-1H2v-1h2V8H2V7h2V5H2V4h2V3h1V1zm1 4v6h5V5H6z"/>
+    </g>
+    <text x="642" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 1</text>
+    <text x="642" y="114" font-size="15.5" font-weight="700" fill="#fff">LocalLLM</text>
+    <text x="642" y="152" font-size="12" fill="#b9bdca">Open-source LLM inside</text>
+    <text x="642" y="169" font-size="12" fill="#b9bdca">Android service</text>
+    <circle cx="646" cy="193" r="4" fill="#93c5fd"/>
+    <text x="656" y="197" font-size="11.5" fill="#8f95a6">Java · LLM</text>
+  </g>
+</svg>

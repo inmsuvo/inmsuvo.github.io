@@ -1,14 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" shape-rendering="crispEdges">
   <defs>
-    <linearGradient id="csky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#17122e"/>
-      <stop offset="42%" stop-color="#3a2352"/>
-      <stop offset="68%" stop-color="#823a62"/>
-      <stop offset="80%" stop-color="#e79072"/>
-      <stop offset="81%" stop-color="#241935"/>
-      <stop offset="100%" stop-color="#0b0c14"/>
-    </linearGradient>
-    <clipPath id="cr"><rect width="840" height="210" rx="16"/></clipPath>
+    <pattern id="dith_3a2352" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="4" height="4" fill="#3a2352"/><rect x="4" y="4" width="4" height="4" fill="#3a2352"/></pattern><pattern id="dith_823a62" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="4" height="4" fill="#823a62"/><rect x="4" y="4" width="4" height="4" fill="#823a62"/></pattern><pattern id="dith_e79072" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="4" height="4" fill="#e79072"/><rect x="4" y="4" width="4" height="4" fill="#e79072"/></pattern>
+    <clipPath id="cr"><rect width="840" height="216" rx="16"/></clipPath>
   </defs>
   <style>
     .smk{animation:smk 5s steps(18,end) infinite}
@@ -20,12 +13,15 @@
     @media (prefers-reduced-motion:reduce){.smk,.smk2,.shm,.shm2{animation:none!important}}
   </style>
   <g clip-path="url(#cr)">
-    <rect width="840" height="210" fill="url(#csky)"/>
-    <!-- Chimney smoke -->
-    <rect class="smk" x="150" y="96" width="8" height="8" fill="#d9b4cf"/>
-    <rect class="smk2" x="154" y="94" width="10" height="10" fill="#d9b4cf"/>
-    <!-- Lakeside cabin -->
-    <g transform="translate(86, 102) scale(3)">
+    <rect x="0" y="0" width="840" height="48" fill="#17122e"/><rect x="0" y="48" width="840" height="44" fill="#3a2352"/><rect x="0" y="92" width="840" height="42" fill="#823a62"/><rect x="0" y="134" width="840" height="34" fill="#e79072"/><rect x="0" y="168" width="840" height="18" fill="#241935"/><rect x="0" y="186" width="840" height="30" fill="#0b0c14"/>
+    <rect x="0" y="40" width="840" height="8" fill="url(#dith_3a2352)"/><rect x="0" y="84" width="840" height="8" fill="url(#dith_823a62)"/><rect x="0" y="126" width="840" height="8" fill="url(#dith_e79072)"/>
+    <!-- Distant lakeside mountain silhouette -->
+    <path fill="#331d45" opacity="0.6" d="M0 168V136l64-24 72 20 88-34 84 26 96-30 92 26 92-22 108 32 88-28 56 18v48z"/>
+    <!-- Smoke puffs -->
+    <rect class="smk" x="148" y="96" width="8" height="8" fill="#d9b4cf"/>
+    <rect class="smk2" x="152" y="94" width="10" height="10" fill="#d9b4cf"/>
+    <!-- Cabin -->
+    <g transform="translate(82, 98) scale(3)">
       <path fill="#2e1d35" d="M22 2h4v7h-4V2z"/>
       <path fill="#4a2b3f" d="M14 4h8v2h3v2h3v2h3v2h3v2H2v-2h3v-2h3V8h3V6h3V4z"/>
       <path fill="#23152a" d="M5 14h26v10H5V14z"/>
@@ -35,23 +31,21 @@
     </g>
     <!-- Water shimmer -->
     <rect class="shm" x="108" y="182" width="38" height="3" fill="#ffc98a"/>
-    <rect class="shm2" x="164" y="192" width="28" height="3" fill="#ffc98a"/>
+    <rect class="shm2" x="164" y="194" width="28" height="3" fill="#ffc98a"/>
     <rect class="shm" x="560" y="184" width="48" height="3" fill="#ffc98a"/>
-    <rect class="shm2" x="628" y="194" width="32" height="3" fill="#ffc98a"/>
+    <rect class="shm2" x="628" y="196" width="32" height="3" fill="#ffc98a"/>
     <!-- Heading -->
-    <text x="236" y="74" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Got an idea?</text>
-    <text x="236" y="108" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Come say hello</text>
-    <text x="236" y="138" font-size="14.5" fill="#f4e6f0">Fastest reply on Telegram.</text>
-    <!-- Wooden signpost -->
-    <rect x="652" y="34" width="16" height="176" fill="#4a2b3a"/>
-    <!-- Top amber arrow board -->
+    <text x="236" y="76" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Got an idea?</text>
+    <text x="236" y="110" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Come say hello</text>
+    <text x="236" y="140" font-size="14.5" fill="#f4e6f0">Fastest reply on Telegram.</text>
+    <!-- Signpost -->
+    <rect x="652" y="34" width="16" height="182" fill="#4a2b3a"/>
     <g transform="rotate(-1.8 660 72)">
       <polygon points="528,44 776,44 798,72 776,100 528,100" fill="#ffc98a"/>
       <text x="554" y="66" font-size="11" fill="#22150b" opacity="0.78">Chat on Telegram</text>
       <text x="554" y="88" font-size="20" font-weight="700" fill="#22150b">@inmsuvo</text>
       <text x="762" y="80" font-size="18" font-weight="700" fill="#22150b">↗</text>
     </g>
-    <!-- Bottom plum arrow board -->
     <g transform="rotate(1.6 660 138)">
       <polygon points="548,110 794,110 794,166 548,166 526,138" fill="#21162f"/>
       <text x="572" y="132" font-size="11" fill="#f1f2f7" opacity="0.75">Visit live portfolio</text>
@@ -59,5 +53,5 @@
       <text x="766" y="146" font-size="18" font-weight="700" fill="#ffc98a">↗</text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="209" rx="16" fill="none" stroke="#eef0f5" stroke-opacity="0.1"/>
+  <rect x="0.5" y="0.5" width="839" height="215" rx="16" fill="none" stroke="#25293f"/>
 </svg>
