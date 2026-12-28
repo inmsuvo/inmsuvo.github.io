@@ -25,7 +25,7 @@
   <g class="pop" style="animation-delay:.14s">
     <rect x="294" y="56" width="250" height="82" rx="14" fill="#1f6b57"/>
     <text x="312" y="86" font-size="17" font-weight="700" fill="#f1f2f7">Android Apps</text>
-    <text x="312" y="106" font-size="12" fill="#d5ece5">Kotlin, Compose &amp; NDK tools</text>
+    <text x="312" y="106" font-size="12" fill="#d5ece5">Kotlin, Compose &amp; NDK</text>
     <rect class="bar" x="492" y="84" width="8" height="36" rx="2" fill="#f7c63f"/>
     <rect class="bar" x="504" y="74" width="8" height="46" rx="2" fill="#a8e0cc" style="animation-delay:.4s"/>
     <rect class="bar" x="516" y="92" width="8" height="28" rx="2" fill="#ffc98a" style="animation-delay:.8s"/>

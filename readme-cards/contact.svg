@@ -18,7 +18,7 @@
     <!-- Distant lakeside mountain silhouette -->
     <path fill="#331d45" opacity="0.6" d="M0 168V136l64-24 72 20 88-34 84 26 96-30 92 26 92-22 108 32 88-28 56 18v48z"/>
     <!-- Smoke puffs -->
-    <rect class="smk" x="148" y="96" width="8" height="8" fill="#d9b4cf"/>
+    <rect class="smk" x="150" y="96" width="8" height="8" fill="#d9b4cf"/>
     <rect class="smk2" x="152" y="94" width="10" height="10" fill="#d9b4cf"/>
     <!-- Cabin -->
     <g transform="translate(82, 98) scale(3)">
@@ -35,9 +35,9 @@
     <rect class="shm" x="560" y="184" width="48" height="3" fill="#ffc98a"/>
     <rect class="shm2" x="628" y="196" width="32" height="3" fill="#ffc98a"/>
     <!-- Heading -->
-    <text x="236" y="76" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Got an idea?</text>
-    <text x="236" y="110" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Come say hello</text>
-    <text x="236" y="140" font-size="14.5" fill="#f4e6f0">Fastest reply on Telegram.</text>
+    <text x="236" y="72" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Got an idea?</text>
+    <text x="236" y="114" font-size="32" font-weight="700" fill="#f1f2f7" letter-spacing="-0.8">Come say hello</text>
+    <text x="236" y="146" font-size="14.5" fill="#f4e6f0">Fastest reply on Telegram.</text>
     <!-- Signpost -->
     <rect x="652" y="34" width="16" height="182" fill="#4a2b3a"/>
     <g transform="rotate(-1.8 660 72)">

@@ -19,7 +19,7 @@
     <rect x="28" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
     <rect x="28" y="56" width="184" height="72" rx="14" fill="url(#g1)"/>
     <rect x="28" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
-    <g transform="translate(154,68) scale(2.6)" fill="#d8b4fe" opacity="0.9">
+    <g transform="translate(154,64) scale(2.35)" fill="#d8b4fe" opacity="0.9">
       <path d="M4 3h2v2h4V3h2v2h1v6h-1v2h-2v-2H6v2H4v-2H3V5h1V3zm2 3v3h1V6H6zm3 0v3h1V6H9z"/>
     </g>
     <text x="42" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 6</text>
@@ -35,7 +35,7 @@
     <rect x="228" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
     <rect x="228" y="56" width="184" height="72" rx="14" fill="url(#g2)"/>
     <rect x="228" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
-    <g transform="translate(354,68) scale(2.6)" fill="#86efac" opacity="0.9">
+    <g transform="translate(354,64) scale(2.35)" fill="#86efac" opacity="0.9">
       <path d="M4 3h2v1h2v1h2v1h2v1h1v2h-1v1h-2v1H8v1H6v1H4V3z"/>
     </g>
     <text x="242" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 1</text>
@@ -51,7 +51,7 @@
     <rect x="428" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
     <rect x="428" y="56" width="184" height="72" rx="14" fill="url(#g3)"/>
     <rect x="428" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
-    <g transform="translate(554,68) scale(2.6)" fill="#fda4af" opacity="0.9">
+    <g transform="translate(554,64) scale(2.35)" fill="#fda4af" opacity="0.9">
       <path d="M7 2h2v1h3v1h2v5h-1v2h-1v1h-1v1H9v1H7v-1H5v-1H4v-1H3V9H2V4h2V3h3V2zm0 4v3h2V6H7z"/>
     </g>
     <text x="442" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 1</text>
@@ -67,7 +67,7 @@
     <rect x="628" y="56" width="184" height="154" rx="14" fill="#12141d" stroke="#25293f"/>
     <rect x="628" y="56" width="184" height="72" rx="14" fill="url(#g4)"/>
     <rect x="628" y="108" width="184" height="20" fill="#12141d" opacity="0.28"/>
-    <g transform="translate(754,68) scale(2.6)" fill="#93c5fd" opacity="0.9">
+    <g transform="translate(754,64) scale(2.35)" fill="#93c5fd" opacity="0.9">
       <path d="M5 1h1v2h2V1h1v2h2V1h1v2h1v1h2v1h-2v2h2v1h-2v2h2v1h-2v1h-1v2h-1v-2H9v2H8v-2H6v2H5v-2H4v-1H2v-1h2V8H2V7h2V5H2V4h2V3h1V1zm1 4v6h5V5H6z"/>
     </g>
     <text x="642" y="80" font-size="11.5" font-weight="700" fill="#ffc98a">★ 1</text>
